@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+myvenv/
+.git/
+.gitignore
+notebooks/
+data/
+*.csv
+*.ipynb
+README.md
+requirements.txt
